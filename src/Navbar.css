@@ -1,0 +1,173 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: Arial, Helvetica, sans-serif;
+}
+
+.navbar {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: 14px 40px;
+  background-color: #fffaf3;
+  border-bottom: 1px solid #ddd;
+}
+
+/* LOGO */
+.logo img {
+  height: 45px;
+  width: auto;
+  display: block;
+}
+
+/* NAV LINKS */
+.nav-links {
+  display: flex;
+  align-items: center;
+  gap: 25px;
+}
+
+.nav-links a {
+  text-decoration: none;
+  color: black;
+  font-size: 15px;
+}
+
+.nav-links a.active {
+  color: #f57c00;
+  border-bottom: 2px solid #f57c00;
+  padding-bottom: 3px;
+}
+
+/* DROPDOWN */
+.dropdown {
+  position: relative;
+  cursor: pointer;
+}
+
+/* IMPORTANT: remove gap */
+.dropdown-menu {
+  position: absolute;
+  top: 100%;   /* attach directly below */
+  left: 0;
+  background: white;
+  border: 1px solid #ccc;
+  min-width: 160px;
+  display: none;
+  z-index: 1000;
+}
+
+/* Show dropdown */
+.dropdown:hover .dropdown-menu {
+  display: block;
+}
+
+/* Dropdown links */
+.dropdown-menu a {
+  display: block;
+  padding: 10px 12px;
+  color: black;
+  text-decoration: none;
+}
+
+.dropdown-menu a:hover {
+  background-color: #f5f5f5;
+}
+
+/* ICONS */
+.nav-icons {
+  display: flex;
+  gap: 15px;
+  font-size: 18px;
+  align-items: center;
+}
+
+/* USER MENU */
+.user-menu {
+  position: relative;
+}
+
+.user-icon {
+  font-size: 22px;
+  cursor: pointer;
+}
+
+.logout-dropdown {
+  position: absolute;
+  top: 28px;
+  right: 0;
+  background: white;
+  border: 1px solid #ddd;
+  padding: 8px 12px;
+  display: none;
+}
+
+.user-menu:hover .logout-dropdown {
+  display: block;
+}
+
+.logout-dropdown:hover {
+  background: #f5f5f5;
+  cursor: pointer;
+}
+
+/* Thunder icon */
+/* SEARCH BAR */
+
+.search-icon{
+cursor:pointer;
+}
+
+.nav-search{
+padding:6px 10px;
+border:1px solid #ccc;
+border-radius:20px;
+outline:none;
+margin-left:10px;
+width:180px;
+}
+
+.bolt {
+  color: orange;
+  cursor: pointer;
+}
+/* NAV LINKS */
+.nav-links {
+display: flex;
+align-items: center;
+gap: 28px;
+}
+
+/* Navbar text style */
+.nav-links a,
+.dropdown span {
+text-decoration: none;
+color: black;
+font-size: 16px;
+font-weight: 700;       /* makes text bold */
+letter-spacing: 0.5px;
+transition: all 0.3s ease;
+}
+
+/* Hover effect */
+.nav-links a:hover,
+.dropdown span:hover {
+color: #f57c00;
+transform: scale(1.05);
+}
+
+/* Active page highlight */
+.nav-links a.active {
+color: #f57c00;
+border-bottom: 3px solid #f57c00;
+padding-bottom: 4px;
+}
+/* CART ICON */
+.cart-icon{
+  cursor: pointer;
+  font-size: 20px;
+  position: relative;
+}
+
+
